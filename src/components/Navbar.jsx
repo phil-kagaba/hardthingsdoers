@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
-import { GiLaurelsTrophy } from "react-icons/gi"; // elegant premium icon
-
+import { GiLaurelsTrophy } from "react-icons/gi"; 
 export default function Navbar() {
   return (
     <nav className="navbar">

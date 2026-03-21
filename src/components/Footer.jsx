@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 export default function Footer() {
   return (
     <footer className="footer">
@@ -15,10 +16,12 @@ export default function Footer() {
         {/* CENTER */}
         <div className="footer-links">
           <h3>Navigation</h3>
-          <a href="/">Home</a>
-          <a href="/about">About</a>
-          <a href="/challenges">Challenges</a>
-          <a href="/team">Team</a>
+          <Link to="/">Home</Link>
+          <Link to="/about">About</Link>
+          <Link to="/challenges">Challenges</Link>
+          <Link to="/team">Team</Link>
+          <Link to="/prototype">Prototype</Link>
+          <Link to="/contact">Contact</Link>
         </div>
 
         {/* RIGHT */}
