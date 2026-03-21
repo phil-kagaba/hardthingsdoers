@@ -16,6 +16,7 @@ export default function Navbar() {
         <Link to="/about">About</Link>
         <Link to="/challenges">Challenges</Link>
         <Link to="/team">Team</Link>
+        <Link to="/prototype">Prototype</Link>
         <Link to="/contact">Contact</Link>
       </div>
 
