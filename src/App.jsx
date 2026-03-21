@@ -8,10 +8,13 @@ import Team from "./pages/Team";
 import Contact from "./pages/Contact";
 import Prototype from "./pages/Prototype";
 import Footer from "./components/Footer";
+import ScrollToTop from "./pages/ScrollToTop";
 
 export default function App() {
   return (
     <BrowserRouter>
+
+    <ScrollToTop />
       <Navbar />
 
       <Routes>
